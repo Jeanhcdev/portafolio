@@ -1,0 +1,60 @@
+{   
+    "Metadata": {
+        "title": "Portafolio de Jean Hidalgo | Desarrollador Full-Stack",
+        "description": "Portafolio profesional de desarrollo web mostrando proyectos con React, Next.js, Python y Django."
+    },
+    "NavBar":{
+        "projectsButton":"Proyectos",
+        "contactButton":"Contacto",
+        "tecnologyButton": "Tecnologias"
+    },
+    "Hero": {
+        "title": "Hola, soy Jean Hidalgo",
+        "subtitle": "Desarrollador Web Full-Stack apasionado por crear aplicaciones modernas y funcionales.",
+        "contactButton": "Contáctame",
+        "cvButton": "Descargar CV",
+        "cvButtonES": "Descargar en Español",
+        "cvButtonEN": "Descargar en Inglés"
+    },
+    "Projects": {
+        "title": "Mis Proyectos",
+        "alternativeText": "Captura de pantalla del proyecto"
+    },
+    "ProjectDetails": {
+        "1": {
+        "title": "FitFood Salud",
+        "description": "Una aplicación web completa que permite a los usuarios explorar y guardar productos, menús y planes de alimentación saludable. Desarrollada con un stack moderno Full-Stack."
+        },
+        "2": {
+        "title": "Portafolio Profesional",
+        "description": "Este mismo portafolio. Creado para demostrar habilidades en desarrollo frontend con las últimas tecnologías, enfocado en rendimiento, SEO y diseño responsivo."
+        }
+    },
+    "Buttons": {
+        "demo": "Ver Demo",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "code": "Código"
+    },
+    "TechStack":{
+        "title":"Mi stack tecnologico",
+        "Frontend": "Frontend",
+        "Backend": "Backend",
+        "Databases": "Bases de Datos",
+        "ToolsDevOps": "Herramientas y DevOps"
+    },
+    "Contact":{
+    "title":"Contactame",
+    "description":"¿Tienes una pregunta o quieres trabajar juntos? Envíame un mensaje."
+    },
+    "ContactForm":{
+        "email": "Tu Email",
+        "message":"Tu Mensaje",
+        "sending": "Enviando...",
+        "send":"Enviar Mensaje",
+        "messageSent": "¡Mensaje enviado con éxito!"
+    },
+    "Footer":{
+        "information": "Todos los derechos reservados."
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "Metadata": {
+        "title": "Jean Hidalgo's Portfolio | Full-Stack Developer",
+        "description": "Professional web development portfolio showcasing projects with React, Next.js, Python, and Django."
+    },
+    "NavBar":{
+        "projectsButton":"Projects",
+        "contactButton":"Contact",
+        "tecnologyButton": "Technologies"
+    },
+    "Hero": {
+        "title": "Hello, I'm Jean Hidalgo",
+        "subtitle": "Full-Stack Web Developer passionate about creating modern and functional applications.",
+        "contactButton": "Contact Me",
+        "cvButton": "Download CV",
+        "cvButtonES": "Download in Spanish",
+        "cvButtonEN": "Download in English"
+    },
+    "Projects": {
+        "title": "My Projects",
+        "alternativeText": "Screenshot of the project"
+    },
+    "ProjectDetails": {
+        "1": {
+        "title": "FitFood Health",
+        "description": "A complete web application that allows users to explore and save healthy products, menus, and meal plans. Developed with a modern Full-Stack."
+        },
+        "2": {
+        "title": "Professional Portfolio",
+        "description": "This very portfolio. Created to demonstrate frontend development skills with the latest technologies, focusing on performance, SEO, and responsive design."
+        }
+    },
+    "Buttons": {
+        "demo": "View Demo",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "code": "Code"
+    },
+    "TechStack":{
+        "title":"My Tecnology Stack",
+        "Frontend": "Frontend",
+        "Backend": "Backend",
+        "Databases": "Databases",
+        "ToolsDevOps": "Tools & DevOps"
+    },
+    "Contact":{
+    "title":"Contact Me",
+    "description": "Have a question or want to work together? Send me a message."
+    },
+    "ContactForm":{
+        "email": "Your Email",
+        "message":"Your Message",
+        "sending": "Sending...",
+        "send":"Send Message",
+        "messageSent": "Message sent successfully!"
+    },
+    "Footer":{
+        "information":"All rights reserved."
+    }
+}
