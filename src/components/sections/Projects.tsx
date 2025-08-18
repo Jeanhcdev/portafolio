@@ -2,6 +2,7 @@
 import { useTranslations } from '@/hooks/useTranslations';
 import ProjectCard from './ProjectCard';
 import { PROJECTS } from '@/data/projects';
+import es from '@/messages/es.json';
 
 const Projects = () => {
     const t = useTranslations();
@@ -22,7 +23,6 @@ const Projects = () => {
                     project={project}
                     title={details.title}
                     description={details.description}
-                    translations={t} 
                     />
                 );
                 })}
