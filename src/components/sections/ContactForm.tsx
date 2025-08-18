@@ -16,7 +16,7 @@ function SubmitButton() {
         <button 
             type="submit" 
             disabled={pending}
-            className=" border border-primary hover:bg-primary text-primary hover:text-primary-foreground font-bold py-2 px-4 rounded transition-colors w-full disabled:bg-border"
+            className=" border border-primary hover:bg-primary text-primary hover:text-primary-foreground font-bold py-2 px-4 rounded transition-colors duration-300 w-full disabled:bg-border"
             >
             {pending ? t.ContactForm.sending : t.ContactForm.send}
         </button>
@@ -35,14 +35,14 @@ export function ContactForm() {
                 name="senderEmail"
                 required
                 placeholder={t.ContactForm.email}
-                className="w-full p-2 rounded bg-border border border-foreground/30 focus:outline-none focus:ring-2 focus:ring-primary"
+                className="w-full p-2 rounded bg-border border border-foreground/30 focus:outline-none focus:ring-2 focus:ring-primary transition-all duration-300"
             />
             <textarea
                 name="message"
                 required
                 rows={5}
                 placeholder={t.ContactForm.message}
-                className="w-full p-2 rounded bg-border border border-foreground/30 focus:outline-none focus:ring-2 focus:ring-primary"
+                className="w-full p-2 rounded bg-border border border-foreground/30 focus:outline-none focus:ring-2 focus:ring-primary transition-all duration-300"
             />
             <SubmitButton />
             {state.error && <p className="text-red-500">{state.error}</p>}

@@ -25,7 +25,7 @@ const TechStack = () => {
                             {skills.map((skill) => (
                             <div 
                                 key={skill.name}
-                                className={`flex items-center gap-3 ${skill.color || 'bg-card'} transition-colors px-4 py-2 rounded-lg text-lg shadow-lg bg-card border border-border shadow-primary/15 `}
+                                className={`flex items-center gap-3 ${skill.color || 'bg-card'} transition-colors duration-300 px-4 py-2 rounded-lg text-lg shadow-lg bg-card border border-border shadow-primary/15 `}
                             >
                             <skill.icon className={`text-2xl ${skill.IconColor}`} />
                                 <span>{skill.name}</span>

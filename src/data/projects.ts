@@ -10,16 +10,16 @@ export interface Project {
 export const PROJECTS: Project[] = [
     {
         id: 1,
-        image: "/images/fitfood.png",
-        tags: ["React", "Django REST", "PostgreSQL", "Tailwind CSS", "Vite"],
+        image: "/images/fitfood.webp",
+        tags: ["React", "Django REST", "PostgreSQL", "Tailwind CSS", "Vite", "Render"],
         liveUrl: "https://fitfoodsalud.netlify.app/",
-        frontendRepoUrl: "https://github.com/tu-usuario/fitfood-frontend-repo",
-        backendRepoUrl: "https://github.com/tu-usuario/fitfood-backend-repo",
+        frontendRepoUrl: "https://github.com/Jeanhcdev/fitfood-frontend",
+        backendRepoUrl: "https://github.com/Jeanhcdev/fitfood-backend",
     },
     {
         id: 2,
-        image: "/images/portafolio.png",
+        image: "/images/portafolio.webp",
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "Headless CMS"],
-        frontendRepoUrl: "https://github.com/tu-usuario/portafolio-profesional",
+        frontendRepoUrl: "https://github.com/Jeanhcdev/portafolio",
     },
 ];

@@ -1,7 +1,9 @@
+// src/components/MobileMenu.tsx
 "use client";
 import Link from 'next/link';
 import { useTranslations } from '@/hooks/useTranslations';
-
+import LanguageSwitcher from './LanguageSwitcher';
+import { ThemeSwitcher } from './ThemeSwitcher';
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -10,7 +12,6 @@ interface MobileMenuProps {
 
 const MobileMenu = ({ isOpen, setIsOpen }: MobileMenuProps) => {
   const t = useTranslations();
-
 
   const handleLinkClick = () => {
     setIsOpen(false);
@@ -25,15 +26,19 @@ const MobileMenu = ({ isOpen, setIsOpen }: MobileMenuProps) => {
       `}
     >
       <div className="container mx-auto flex flex-col items-start space-y-4 p-4">
-        <Link href="#proyectos" onClick={handleLinkClick} className="text-foreground hover:text-primary transition-colors">
-          {t.NavBar.projectsButton}
-        </Link>
-        <Link href="#stack" onClick={handleLinkClick} className="text-foreground hover:text-primary transition-colors">
-          {t.NavBar.tecnologyButton}
-        </Link>
-        <Link href="#contacto" onClick={handleLinkClick} className="text-foreground hover:text-primary transition-colors">
-          {t.NavBar.contactButton}
-        </Link>
+        {/* Enlaces de Navegación */}
+        <Link href="#proyectos" onClick={handleLinkClick} className="text-foreground hover:text-primary transition-colors">{t.NavBar.projectsButton}</Link>
+        <Link href="#tecnologias" onClick={handleLinkClick} className="text-foreground hover:text-primary transition-colors">{t.NavBar.tecnologyButton}</Link>
+        <Link href="#contacto" onClick={handleLinkClick} className="text-foreground hover:text-primary transition-colors">{t.NavBar.contactButton}</Link>
+
+        {/* Separador */}
+        <div className="w-full border-t border-border my-2" />
+
+        {/* Controles de Idioma y Tema */}
+        <div className="flex items-center justify-between w-full">
+          <LanguageSwitcher />
+          <ThemeSwitcher />
+        </div>
       </div>
     </div>
   );

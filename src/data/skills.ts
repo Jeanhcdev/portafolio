@@ -2,6 +2,7 @@ import type { IconType } from "react-icons";
 import PythonIcon from "@/components/icons/PythonIcon"; 
 import SqlLiteIcon from "@/components/icons/SqlLiteIcon"; 
 import NetlifyIcon from "@/components/icons/NetlifyIcon"
+import RenderIcon from "@/components/icons/RenderIcon"
 import PostgreSqlIcon from "@/components/icons/PostgreSqlIcon"
 import {
     SiHtml5, SiCss3, SiJavascript, SiTypescript, SiReact, SiNextdotjs,
@@ -32,7 +33,7 @@ import {
             { name: "JavaScript", icon: SiJavascript, color: " hover:bg-[#F7E025]/30",IconColor: "fill-[#F7E025]" },
             { name: "TypeScript", icon: SiTypescript, color: " hover:bg-sky-600/30" ,IconColor: "fill-[#377CC7]"},
             { name: "React", icon: SiReact, color: " hover:bg-cyan-500/30",IconColor: "fill-[#08D9FF]" },
-            { name: "Next.js", icon: SiNextdotjs, color: "hover:bg-foreground/30" ,IconColor: "fill-[#080808]"},
+            { name: "Next.js", icon: SiNextdotjs, color: "hover:bg-foreground/30" ,IconColor: "fill-foreground"},
             { name: "Tailwind CSS", icon: SiTailwindcss, color: " hover:bg-[#3EBFF8]/30" ,IconColor: "fill-[#3EBFF8]"},
         ],
     },
@@ -56,8 +57,9 @@ import {
             skills: [
             { name: "Git", icon: SiGit, color: " hover:bg-[#F05539]/30",IconColor: "fill-[#F05539]" },
             { name: "GitHub", icon: SiGithub, color: " hover:bg-foreground/30" ,IconColor: "fill-foreground"},
-            { name: "Vercel", icon: SiVercel, color: " hover:bg-foreground/30",IconColor: "fill-black" },
+            { name: "Vercel", icon: SiVercel, color: " hover:bg-foreground/30",IconColor: "fill-foreground" },
             { name: "Netlify", icon: NetlifyIcon, color: " hover:bg-[#05BDBA]/50" },
+            { name: "Render", icon: RenderIcon, color: " hover:bg-foreground/30", IconColor: "fill-foreground" },
             { name: "Docker", icon: SiDocker, color: " hover:bg-[#2A99ED]/30" , IconColor:"fill-[#2A99ED]"},
             ],
     },
